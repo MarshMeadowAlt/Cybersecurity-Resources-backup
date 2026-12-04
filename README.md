@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Cybersecurity-Resources](https://github.com/MarshMeadow/Cybersecurity-Resources)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Cybersecurity-Resources
 
 Pentesting tools, learning resources, labs, CTFs, and defensive security.
